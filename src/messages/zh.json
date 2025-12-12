@@ -1,0 +1,193 @@
+{
+  "common": {
+    "loading": "加载中...",
+    "saving": "保存中...",
+    "save": "保存",
+    "cancel": "取消",
+    "delete": "删除",
+    "edit": "编辑",
+    "create": "创建",
+    "search": "搜索",
+    "settings": "设置",
+    "back": "返回",
+    "confirm": "确认",
+    "close": "关闭"
+  },
+  "landing": {
+    "title": "您的个人",
+    "titleHighlight": "内容工厂",
+    "description": "一个美观的、类似 Notion 的写作体验。轻松写作、润色和发布您的想法。",
+    "signIn": "登录",
+    "getStarted": "开始使用",
+    "startWriting": "开始写作",
+    "learnMore": "了解更多",
+    "features": {
+      "title": "创作所需的一切",
+      "editor": {
+        "title": "类 Notion 编辑器",
+        "description": "美观的所见即所得编辑，支持斜杠命令、Markdown 和拖拽块。"
+      },
+      "ai": {
+        "title": "AI 助手",
+        "description": "获取写作建议、改进内容，由 DeepSeek AI 提供支持。"
+      },
+      "sync": {
+        "title": "即时同步",
+        "description": "实时云同步，支持离线使用。再也不会丢失您的作品。"
+      }
+    },
+    "footer": "使用 Next.js、Convex 和爱心构建。"
+  },
+  "sidebar": {
+    "newDocument": "新建文档",
+    "search": "搜索",
+    "dashboard": "仪表盘",
+    "documents": "文档",
+    "ideas": "灵感素材",
+    "calendar": "日历",
+    "settings": "设置",
+    "trash": "回收站",
+    "recentDocuments": "最近文档",
+    "noDocuments": "暂无文档",
+    "lightMode": "浅色模式",
+    "darkMode": "深色模式"
+  },
+  "dashboard": {
+    "welcome": "欢迎回来，{name}",
+    "overview": "这是您的内容概览",
+    "newDocument": "新建文档",
+    "quickNote": "快速笔记",
+    "stats": {
+      "total": "总文档数",
+      "drafts": "草稿",
+      "polishing": "润色中",
+      "published": "已发布"
+    },
+    "recentDocuments": "最近文档",
+    "latestWork": "您最新的写作作品",
+    "noDocumentsYet": "暂无文档",
+    "startWriting": "开始写作您的第一篇杰作",
+    "createDocument": "创建文档",
+    "updated": "更新于"
+  },
+  "documents": {
+    "title": "文档",
+    "manage": "管理您的所有文档",
+    "newDocument": "新建文档",
+    "noDocuments": "未找到文档",
+    "createToStart": "创建新文档开始使用",
+    "all": "全部",
+    "draft": "草稿",
+    "polishing": "润色中",
+    "finished": "已完成",
+    "published": "已发布",
+    "archive": "归档",
+    "updated": "更新于"
+  },
+  "editor": {
+    "untitled": "无标题",
+    "placeholder": "开始输入您的内容...",
+    "headingPlaceholder": "标题...",
+    "created": "创建于",
+    "updated": "更新于",
+    "notFound": "文档不存在",
+    "notFoundDescription": "该文档可能已被删除或您没有访问权限。",
+    "backToDocuments": "返回文档列表",
+    "status": {
+      "draft": "草稿",
+      "polishing": "润色中",
+      "finished": "已完成",
+      "published": "已发布"
+    },
+    "toolbar": {
+      "bold": "粗体",
+      "italic": "斜体",
+      "strikethrough": "删除线",
+      "code": "代码",
+      "highlight": "高亮",
+      "heading1": "标题 1",
+      "heading2": "标题 2",
+      "heading3": "标题 3",
+      "bulletList": "无序列表",
+      "numberedList": "有序列表",
+      "taskList": "任务列表",
+      "quote": "引用",
+      "horizontalRule": "分隔线",
+      "image": "图片",
+      "undo": "撤销",
+      "redo": "重做"
+    }
+  },
+  "ideas": {
+    "title": "灵感素材库",
+    "description": "收集和管理您的写作灵感",
+    "newIdea": "新建素材",
+    "noIdeas": "暂无素材",
+    "startCollecting": "开始收集您的灵感和想法",
+    "types": {
+      "text": "文本",
+      "image": "图片",
+      "link": "链接"
+    },
+    "addNote": "添加备注",
+    "addTags": "添加标签"
+  },
+  "settings": {
+    "title": "设置",
+    "description": "管理您的账户和应用设置",
+    "language": {
+      "title": "语言",
+      "description": "选择界面显示语言"
+    },
+    "theme": {
+      "title": "主题",
+      "description": "选择您喜欢的外观",
+      "light": "浅色",
+      "dark": "深色",
+      "system": "跟随系统"
+    },
+    "wechat": {
+      "title": "微信公众号",
+      "description": "配置微信公众号 API 以发布文章",
+      "appId": "AppID",
+      "appSecret": "AppSecret",
+      "save": "保存配置"
+    },
+    "account": {
+      "title": "账户",
+      "description": "管理您的账户信息"
+    },
+    "danger": {
+      "title": "危险操作",
+      "deleteAccount": "删除账户",
+      "deleteWarning": "此操作不可逆，将删除您的所有数据。"
+    }
+  },
+  "trash": {
+    "title": "回收站",
+    "description": "已归档的文档",
+    "empty": "回收站为空",
+    "restore": "恢复",
+    "deletePermanently": "永久删除"
+  },
+  "calendar": {
+    "title": "发布日历",
+    "description": "查看您的发布历史和写作活跃度"
+  },
+  "ai": {
+    "title": "AI 助手",
+    "askQuestion": "向 AI 提问...",
+    "continue": "续写",
+    "improve": "改进",
+    "simplify": "精简",
+    "expand": "扩展",
+    "translate": "翻译",
+    "generating": "AI 正在思考..."
+  },
+  "search": {
+    "placeholder": "搜索文档...",
+    "noResults": "未找到匹配的文档",
+    "recent": "最近文档",
+    "results": "搜索结果"
+  }
+}

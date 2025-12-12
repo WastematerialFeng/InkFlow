@@ -1,0 +1,193 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "saving": "Saving...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "search": "Search",
+    "settings": "Settings",
+    "back": "Back",
+    "confirm": "Confirm",
+    "close": "Close"
+  },
+  "landing": {
+    "title": "Your Personal",
+    "titleHighlight": "Content Factory",
+    "description": "A beautiful, Notion-like writing experience for your personal content. Write, polish, and publish your ideas with ease.",
+    "signIn": "Sign In",
+    "getStarted": "Get Started",
+    "startWriting": "Start Writing",
+    "learnMore": "Learn More",
+    "features": {
+      "title": "Everything you need to create",
+      "editor": {
+        "title": "Notion-like Editor",
+        "description": "Beautiful WYSIWYG editing with slash commands, markdown support, and drag & drop blocks."
+      },
+      "ai": {
+        "title": "AI Assistant",
+        "description": "Get writing suggestions, improve your content, and ask questions powered by DeepSeek AI."
+      },
+      "sync": {
+        "title": "Instant Sync",
+        "description": "Real-time cloud sync with offline support. Never lose your work again."
+      }
+    },
+    "footer": "Built with Next.js, Convex, and love."
+  },
+  "sidebar": {
+    "newDocument": "New Document",
+    "search": "Search",
+    "dashboard": "Dashboard",
+    "documents": "Documents",
+    "ideas": "Ideas",
+    "calendar": "Calendar",
+    "settings": "Settings",
+    "trash": "Trash",
+    "recentDocuments": "Recent Documents",
+    "noDocuments": "No documents yet",
+    "lightMode": "Light Mode",
+    "darkMode": "Dark Mode"
+  },
+  "dashboard": {
+    "welcome": "Welcome back, {name}",
+    "overview": "Here's your content overview",
+    "newDocument": "New Document",
+    "quickNote": "Quick Note",
+    "stats": {
+      "total": "Total Documents",
+      "drafts": "Drafts",
+      "polishing": "Polishing",
+      "published": "Published"
+    },
+    "recentDocuments": "Recent Documents",
+    "latestWork": "Your latest writing work",
+    "noDocumentsYet": "No documents yet",
+    "startWriting": "Start writing your first masterpiece",
+    "createDocument": "Create Document",
+    "updated": "Updated"
+  },
+  "documents": {
+    "title": "Documents",
+    "manage": "Manage all your documents",
+    "newDocument": "New Document",
+    "noDocuments": "No documents found",
+    "createToStart": "Create a new document to get started",
+    "all": "All",
+    "draft": "Draft",
+    "polishing": "Polishing",
+    "finished": "Finished",
+    "published": "Published",
+    "archive": "Archive",
+    "updated": "Updated"
+  },
+  "editor": {
+    "untitled": "Untitled",
+    "placeholder": "Start typing your content...",
+    "headingPlaceholder": "Heading...",
+    "created": "Created",
+    "updated": "Updated",
+    "notFound": "Document not found",
+    "notFoundDescription": "This document may have been deleted or you don't have access.",
+    "backToDocuments": "Back to Documents",
+    "status": {
+      "draft": "Draft",
+      "polishing": "Polishing",
+      "finished": "Finished",
+      "published": "Published"
+    },
+    "toolbar": {
+      "bold": "Bold",
+      "italic": "Italic",
+      "strikethrough": "Strikethrough",
+      "code": "Code",
+      "highlight": "Highlight",
+      "heading1": "Heading 1",
+      "heading2": "Heading 2",
+      "heading3": "Heading 3",
+      "bulletList": "Bullet List",
+      "numberedList": "Numbered List",
+      "taskList": "Task List",
+      "quote": "Blockquote",
+      "horizontalRule": "Horizontal Rule",
+      "image": "Image",
+      "undo": "Undo",
+      "redo": "Redo"
+    }
+  },
+  "ideas": {
+    "title": "Ideas & Assets",
+    "description": "Collect and manage your writing inspiration",
+    "newIdea": "New Idea",
+    "noIdeas": "No ideas yet",
+    "startCollecting": "Start collecting your inspiration and thoughts",
+    "types": {
+      "text": "Text",
+      "image": "Image",
+      "link": "Link"
+    },
+    "addNote": "Add note",
+    "addTags": "Add tags"
+  },
+  "settings": {
+    "title": "Settings",
+    "description": "Manage your account and app settings",
+    "language": {
+      "title": "Language",
+      "description": "Choose your interface language"
+    },
+    "theme": {
+      "title": "Theme",
+      "description": "Choose your preferred appearance",
+      "light": "Light",
+      "dark": "Dark",
+      "system": "System"
+    },
+    "wechat": {
+      "title": "WeChat Official Account",
+      "description": "Configure WeChat API to publish articles",
+      "appId": "AppID",
+      "appSecret": "AppSecret",
+      "save": "Save Configuration"
+    },
+    "account": {
+      "title": "Account",
+      "description": "Manage your account information"
+    },
+    "danger": {
+      "title": "Danger Zone",
+      "deleteAccount": "Delete Account",
+      "deleteWarning": "This action is irreversible and will delete all your data."
+    }
+  },
+  "trash": {
+    "title": "Trash",
+    "description": "Archived documents",
+    "empty": "Trash is empty",
+    "restore": "Restore",
+    "deletePermanently": "Delete Permanently"
+  },
+  "calendar": {
+    "title": "Publishing Calendar",
+    "description": "View your publishing history and writing activity"
+  },
+  "ai": {
+    "title": "AI Assistant",
+    "askQuestion": "Ask AI...",
+    "continue": "Continue",
+    "improve": "Improve",
+    "simplify": "Simplify",
+    "expand": "Expand",
+    "translate": "Translate",
+    "generating": "AI is thinking..."
+  },
+  "search": {
+    "placeholder": "Search documents...",
+    "noResults": "No matching documents found",
+    "recent": "Recent Documents",
+    "results": "Search Results"
+  }
+}
